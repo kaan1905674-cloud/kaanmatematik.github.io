@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<h1>9.Kaan Akademi</h1>
+
+<style>
+body{
+    font-family: Arial;
+    background-color:#f4f6f9;
+    margin:40px;
+}
+
+h1{
+    text-align:center;
+    color:#1a237e;
+}
+
+h2{
+    color:#0d47a1;
+    margin-top:40px;
+}
+
+.kutu{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+    margin-top:10px;
+    padding:6px 12px;
+    border:none;
+    border-radius:6px;
+    background:#1976d2;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+.cevap{
+    display:none;
+    margin-top:8px;
+    font-weight:bold;
+    color:green;
+}
+</style>
+
+<script>
+function goster(id){
+    var x = document.getElementById(id);
+    if(x.style.display === "none"){
+        x.style.display = "block";
+    }else{
+        x.style.display = "none";
+    }
+}
+</script>
+</head>
+
+<body>
+
+<h1>9. Sınıf Üçgenler Konu Anlatımı ve Test</h1>
+
+<div class="kutu">
+<h2>KONU ANLATIMI</h2>
+
+<p><b>1) Üçgenin İç Açıları Toplamı</b><br>
+Bir üçgenin iç açıları toplamı her zaman 180°’dir. 
+Bu kural tüm üçgenler için geçerlidir.</p>
+
+<p><b>2) Üçgen Çeşitleri</b><br>
+Kenarlarına göre: Eşkenar, İkizkenar, Çeşitkenar<br>
+Açılarına göre: Dar açılı, Dik açılı, Geniş açılı</p>
+
+<p><b>3) Üçgen Eşitsizliği</b><br>
+Bir üçgende herhangi iki kenarın toplamı üçüncü kenardan büyük olmalıdır.</p>
+
+<p><b>4) Dış Açı Kuralı</b><br>
+Bir üçgende bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir.</p>
+
+<p><b>5) Büyük Açı – Büyük Kenar İlişkisi</b><br>
+Bir üçgende büyük açının karşısında büyük kenar bulunur.</p>
+
+<p><b>6) Dik Üçgen</b><br>
+Bir açısı 90° olan üçgendir. 90°’nin karşısındaki kenara hipotenüs denir.</p>
+
+</div>
+
+<h2>TEST SORULARI (Orta-Zor Seviye)</h2>
+
+<!-- SORU 1 -->
+<div class="kutu">
+<p><b>1)</b> Bir üçgende iki açı 2x ve 3x, üçüncü açı 40° ise x kaçtır?</p>
+A) 10 &nbsp; B) 14 &nbsp; C) 20 &nbsp; D) 28 &nbsp; E) 35
+<br>
+<button onclick="goster('c1')">Cevabı Göster</button>
+<div id="c1" class="cevap">Cevap: B (2x+3x+40=180 → 5x=140 → x=28)</div>
+</div>
+
+<!-- SORU 2 -->
+<div class="kutu">
+<p><b>2)</b> 5, 7 ve x kenarlı bir üçgende x aşağıdakilerden hangisi olamaz?</p>
+A) 2 &nbsp; B) 3 &nbsp; C) 6 &nbsp; D) 10 &nbsp; E) 11
+<br>
+<button onclick="goster('c2')">Cevabı Göster</button>
+<div id="c2" class="cevap">Cevap: E (5+7> x olmalı → x<12, ama 5+ x >7 olmalı → x>2)</div>
+</div>
+
+<!-- SORU 3 -->
+<div class="kutu">
+<p><b>3)</b> Bir üçgende bir dış açı 130° ise komşu olmayan iç açılar toplamı kaçtır?</p>
+A) 50 &nbsp; B) 80 &nbsp; C) 100 &nbsp; D) 130 &nbsp; E) 150
+<br>
+<button onclick="goster('c3')">Cevabı Göster</button>
+<div id="c3" class="cevap">Cevap: D</div>
+</div>
+
+<!-- SORU 4 -->
+<div class="kutu">
+<p><b>4)</b> Açıları 4x, 5x ve 6x olan üçgende en büyük açı kaçtır?</p>
+A) 60 &nbsp; B) 72 &nbsp; C) 90 &nbsp; D) 96 &nbsp; E) 108
+<br>
+<button onclick="goster('c4')">Cevabı Göster</button>
+<div id="c4" class="cevap">Cevap: E (15x=180 → x=12 → 6x=72)</div>
+</div>
+
+<!-- SORU 5 -->
+<div class="kutu">
+<p><b>5)</b> 8, 15, 17 kenarlı üçgen nedir?</p>
+A) Dar &nbsp; B) Dik &nbsp; C) Geniş &nbsp; D) Eşkenar &nbsp; E) İkizkenar
+<br>
+<button onclick="goster('c5')">Cevabı Göster</button>
+<div id="c5" class="cevap">Cevap: B (Pisagor sağlar)</div>
+</div>
+
+<!-- 6-15 KISA AMA ZORLAYICI -->
+
+<div class="kutu">
+<p><b>6)</b> İki açısı 45° olan üçgen nedir?</p>
+A) Dik &nbsp; B) Dar &nbsp; C) Geniş &nbsp; D) Çeşitkenar &nbsp; E) Eşkenar
+<button onclick="goster('c6')">Cevabı Göster</button>
+<div id="c6" class="cevap">Cevap: A</div>
+</div>
+
+<div class="kutu">
+<p><b>7)</b> Bir üçgende en büyük açı 100° ise üçgen?</p>
+A) Dar &nbsp; B) Dik &nbsp; C) Geniş &nbsp; D) Eşkenar &nbsp; E) İkizkenar
+<button onclick="goster('c7')">Cevabı Göster</button>
+<div id="c7" class="cevap">Cevap: C</div>
+</div>
+
+<div class="kutu">
+<p><b>8)</b> 6, 6, 8 kenarlı üçgen?</p>
+A) Eşkenar &nbsp; B) İkizkenar &nbsp; C) Dik &nbsp; D) Geniş &nbsp; E) Çeşitkenar
+<button onclick="goster('c8')">Cevabı Göster</button>
+<div id="c8" class="cevap">Cevap: B</div>
+</div>
+
+<div class="kutu">
+<p><b>9)</b> Bir üçgende bir açı 120° ise diğer iki açının toplamı?</p>
+A) 30 &nbsp; B) 40 &nbsp; C) 50 &nbsp; D) 60 &nbsp; E) 70
+<button onclick="goster('c9')">Cevabı Göster</button>
+<div id="c9" class="cevap">Cevap: D</div>
+</div>
+
+<div class="kutu">
+<p><b>10)</b> 3, 4, 6 kenarlı üçgen?</p>
+A) Dar &nbsp; B) Dik &nbsp; C) Geniş &nbsp; D) Eşkenar &nbsp; E) İkizkenar
+<button onclick="goster('c10')">Cevabı Göster</button>
+<div id="c10" class="cevap">Cevap: C</div>
+</div>
+
+<div class="kutu">
+<p><b>11)</b> 7, 24, 25 üçgeni?</p>
+A) Dar &nbsp; B) Dik &nbsp; C) Geniş &nbsp; D) İkizkenar &nbsp; E) Çeşitkenar
+<button onclick="goster('c11')">Cevabı Göster</button>
+<div id="c11" class="cevap">Cevap: B</div>
+</div>
+
+<div class="kutu">
+<p><b>12)</b> Bir üçgende en küçük kenar karşısındaki açı?</p>
+A) En büyük &nbsp; B) En küçük &nbsp; C) 90° &nbsp; D) 60° &nbsp; E) Belirsiz
+<button onclick="goster('c12')">Cevabı Göster</button>
+<div id="c12" class="cevap">Cevap: B</div>
+</div>
+
+<div class="kutu">
+<p><b>13)</b> Açıları 30°, 60°, 90° üçgen?</p>
+A) Dik &nbsp; B) Dar &nbsp; C) Geniş &nbsp; D) Eşkenar &nbsp; E) İkizkenar
+<button onclick="goster('c13')">Cevabı Göster</button>
+<div id="c13" class="cevap">Cevap: A</div>
+</div>
+
+<div class="kutu">
+<p><b>14)</b> 10, 10, 10 üçgen?</p>
+A) Dik &nbsp; B) İkizkenar &nbsp; C) Geniş &nbsp; D) Eşkenar &nbsp; E) Dar
+<button onclick="goster('c14')">Cevabı Göster</button>
+<div id="c14" class="cevap">Cevap: D</div>
+</div>
+
+<div class="kutu">
+<p><b>15)</b> Bir üçgende iki kenar 9 ve 12 ise üçüncü kenar en fazla kaç olabilir?</p>
+A) 2 &nbsp; B) 3 &nbsp; C) 20 &nbsp; D) 21 &nbsp; E) 22
+<button onclick="goster('c15')">Cevabı Göster</button>
+<div id="c15" class="cevap">Cevap: D (9+12=21’den küçük olmalı)</div>
+</div>
+
+</body>
+</html>
